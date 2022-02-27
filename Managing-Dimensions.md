@@ -29,6 +29,6 @@ Where `namespace:theskygridconfig` is the id of the skygrid config. The `biome_s
 
 Examples for custom skygrid dimensions can be found [here](https://github.com/PssbleTrngle/Skygrid/tree/1.18.x/Common/src/main/resources/data/skygrid/dimension) and there respective skygrid config files [here](https://github.com/PssbleTrngle/Skygrid/tree/1.18.x/Common/src/generated/resources/data/skygrid/skygrid/dimensions)
 
-## Adding a configuration for a existing dimension
+## Adding a configuration for an existing dimension
 Configurations for non-vanilla dimensions must also modify the respective dimensions JSON file mentioned [above](#creating-a-custom-dimension).
 You can keep the defined `type`, but must replace the `generator` property. 

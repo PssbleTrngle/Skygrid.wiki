@@ -148,7 +148,7 @@ There are two property transformers available.
 <block id="wheat">
    <cycle key="age" />
    <set key="half" value="upper"> 
-   <!-- 'half' will be ignored because wheat has no 'half property -->
+   <!-- 'half' will be ignored because wheat has no 'half' property -->
 </block>
 
 <tag id="logs">
