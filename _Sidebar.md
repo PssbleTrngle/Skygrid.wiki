@@ -1,0 +1,2 @@
+[Default Configuration Files](https://github.com/PssbleTrngle/Skygrid/tree/1.18.x/Common/src/generated/resources/data/minecraft/skygrid/dimensions)  
+[Additionally Datapacks](https://github.com/PssbleTrngle/Skygrid/tree/1.18.x/datapacks)
