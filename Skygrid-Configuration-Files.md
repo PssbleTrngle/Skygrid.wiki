@@ -118,7 +118,7 @@ There are two types of extras, the `<offset>` and the `<side>`. All use cases of
 
 - The `<side>` requires an `on` property which can be one of `up`, `down`, `north`, `east`, `south` or `west` and an optional `offset` (default: `"1"`) defining the distance from the base block.
 
-- The `<cardinal>` uses of the cardinal directions (north, east, south, west) at random to place a block on. Otherwise, it acts like the `<side>`
+- The `<cardinal>` uses of the cardinal directions (north, east, south, west) at random to place a block on. Otherwise, it acts like the `<side>`. It also rotates the attached block relative to the direction it has choosen. This can be disabled by setting the `rotate` property to false
 
 - The `<offset>` can be given any of `x`, `y` and `z` as coordinate offsets.
 
