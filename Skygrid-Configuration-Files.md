@@ -116,7 +116,9 @@ Any kind of block provider can also contain any amount of extras. Extras generat
 
 There are two types of extras, the `<offset>` and the `<side>`. All use cases of `sides` could also be done with `offsets`.
 
-- The `<side>` can take a `on` property which can be one of `up`, `down`, `north`, `east`, `south` or `west` and an optional `offset` (default: `"1"`) defining the distance from the base block. If no `on` property is provided, one of the cardinal directions (north, east, south, west) will be choosen at random
+- The `<side>` requires an `on` property which can be one of `up`, `down`, `north`, `east`, `south` or `west` and an optional `offset` (default: `"1"`) defining the distance from the base block.
+
+- The `<cardinal>` uses of the cardinal directions (north, east, south, west) at random to place a block on. Otherwise, it acts like the `<side>`
 
 - The `<offset>` can be given any of `x`, `y` and `z` as coordinate offsets.
 
